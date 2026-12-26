@@ -1,0 +1,7 @@
+aws_project       = "terraform-portfolio"
+vpc_cidr          = "192.168.0.0/16"
+public_subnet     = "192.168.1.0/24"
+availability_zone = "ap-south-1a"
+instance_ami      = "ami-0960c2f9139091f16"
+instance_type     = "t3.micro"
+bucket_name       = "ritesh-terraform-portfolio-2026"
